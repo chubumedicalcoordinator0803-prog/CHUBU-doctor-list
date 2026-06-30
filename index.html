@@ -1,0 +1,2963 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>沖縄県立中部病院 医師顔写真表（紹介状宛名用）</title>
+<style>
+:root {
+  --blue:#0f4c81;
+  --blue2:#1565a9;
+  --light:#eef6fb;
+  --border:#d7e3ee;
+  --text:#1f2937;
+  --muted:#5b6774;
+}
+* { box-sizing: border-box; }
+body {
+  margin:0;
+  font-family: "Yu Gothic", "Yu Gothic UI", "Hiragino Sans", "Meiryo", system-ui, sans-serif;
+  color:var(--text);
+  background:#f6f8fb;
+}
+header {
+  background:linear-gradient(135deg,var(--blue),var(--blue2));
+  color:white;
+  padding:28px 34px 22px;
+}
+header h1 {
+  margin:0;
+  font-size:28px;
+  letter-spacing:.03em;
+}
+header .subtitle {
+  margin-top:8px;
+  font-size:14px;
+  opacity:.92;
+}
+.stats {
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+  margin-top:18px;
+}
+.stat {
+  background:rgba(255,255,255,.15);
+  border:1px solid rgba(255,255,255,.32);
+  border-radius:12px;
+  padding:10px 14px;
+  min-width:128px;
+}
+.stat b { font-size:22px; display:block; }
+.stat span { font-size:12px; opacity:.9; }
+main {
+  max-width:1240px;
+  margin:0 auto;
+  padding:22px 24px 48px;
+}
+.notice {
+  background:#fff;
+  border:1px solid var(--border);
+  border-left:6px solid var(--blue);
+  padding:14px 16px;
+  border-radius:12px;
+  margin-bottom:16px;
+  font-size:13px;
+  line-height:1.7;
+}
+.controls {
+  position:sticky;
+  top:0;
+  z-index:10;
+  background:rgba(246,248,251,.95);
+  backdrop-filter:blur(6px);
+  padding:10px 0 12px;
+}
+.search {
+  display:flex;
+  gap:8px;
+  align-items:center;
+}
+.search input {
+  width:100%;
+  padding:12px 14px;
+  border:1px solid var(--border);
+  border-radius:10px;
+  font-size:15px;
+}
+button {
+  border:0;
+  border-radius:10px;
+  background:var(--blue);
+  color:white;
+  padding:12px 16px;
+  font-weight:700;
+  cursor:pointer;
+}
+.toc {
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  margin:12px 0 8px;
+}
+.toc a {
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  text-decoration:none;
+  color:var(--blue);
+  background:white;
+  border:1px solid var(--border);
+  border-radius:999px;
+  padding:7px 10px;
+  font-size:12px;
+}
+.toc span {
+  color:white;
+  background:var(--blue);
+  border-radius:999px;
+  padding:1px 6px;
+  font-size:11px;
+}
+.cat h2 {
+  margin:28px 0 12px;
+  font-size:22px;
+  color:var(--blue);
+  border-bottom:3px solid var(--blue);
+  padding-bottom:7px;
+}
+.dept {
+  margin:18px 0 26px;
+  break-inside:avoid;
+}
+.dept h3 {
+  display:flex;
+  align-items:baseline;
+  gap:10px;
+  margin:0 0 10px;
+  font-size:18px;
+  color:#0b3558;
+}
+.dept h3 span {
+  font-size:12px;
+  color:#fff;
+  background:#597b9a;
+  padding:2px 8px;
+  border-radius:999px;
+}
+.cards {
+  display:grid;
+  grid-template-columns: repeat(auto-fill, minmax(265px, 1fr));
+  gap:12px;
+}
+.card {
+  background:white;
+  border:1px solid var(--border);
+  border-radius:14px;
+  overflow:hidden;
+  display:grid;
+  grid-template-columns:88px 1fr;
+  min-height:132px;
+  box-shadow:0 2px 7px rgba(15,76,129,.06);
+  break-inside:avoid;
+}
+.photo_wrap {
+  background:#e9eef3;
+  min-height:132px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-right:1px solid var(--border);
+}
+.photo_wrap img {
+  width:88px;
+  height:132px;
+  object-fit:cover;
+  display:block;
+}
+.photo_wrap.noimg img {
+  object-fit:contain;
+  padding:8px;
+  opacity:.65;
+}
+.info {
+  padding:10px 11px 9px;
+  min-width:0;
+}
+.dept_label {
+  color:var(--blue);
+  font-size:11px;
+  font-weight:700;
+  margin-bottom:3px;
+}
+.name {
+  font-size:18px;
+  font-weight:800;
+  letter-spacing:.02em;
+  line-height:1.2;
+}
+.name small {
+  font-size:11px;
+  font-weight:600;
+  color:var(--muted);
+}
+.role {
+  margin-top:5px;
+  color:#334155;
+  font-size:12px;
+  font-weight:700;
+}
+.spec {
+  margin-top:4px;
+  color:var(--muted);
+  font-size:11.5px;
+  line-height:1.35;
+}
+.addressee {
+  margin-top:7px;
+  padding:6px 7px;
+  background:var(--light);
+  border-radius:8px;
+  color:#0b4b7a;
+  font-size:11.2px;
+  line-height:1.35;
+  font-weight:700;
+}
+.note {
+  margin:6px 0 0;
+  color:#a16207;
+  font-size:10.5px;
+  line-height:1.3;
+}
+footer {
+  margin-top:28px;
+  color:var(--muted);
+  font-size:12px;
+  border-top:1px solid var(--border);
+  padding-top:16px;
+}
+.hidden { display:none !important; }
+@media print {
+  body { background:white; }
+  header { padding:18px 22px; }
+  main { max-width:none; padding:14px 16px; }
+  .controls, .toc, button { display:none !important; }
+  .notice { font-size:10.5px; padding:8px 10px; margin-bottom:10px; }
+  .cat h2 { font-size:18px; margin-top:18px; }
+  .dept h3 { font-size:15px; }
+  .cards { grid-template-columns: repeat(3, 1fr); gap:8px; }
+  .card { grid-template-columns:68px 1fr; min-height:106px; box-shadow:none; border-radius:8px; }
+  .photo_wrap { min-height:106px; }
+  .photo_wrap img { width:68px; height:106px; }
+  .info { padding:7px 8px; }
+  .name { font-size:14px; }
+  .role,.spec,.addressee { font-size:9.2px; }
+  .dept { page-break-inside:avoid; }
+  a { color:inherit; text-decoration:none; }
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>沖縄県立中部病院 医師顔写真表</h1>
+  <div class="subtitle">紹介状の宛名を固有名詞で記載するための参照用。公式ホームページ掲載情報をもとに作成。作成日：2026年6月30日</div>
+  <div class="stats">
+    <div class="stat"><b>34</b><span>掲載診療科・センター</span></div>
+    <div class="stat"><b>170</b><span>掲載医師・応援医師等</span></div>
+    <div class="stat"><b>104</b><span>公式写真あり</span></div>
+  </div>
+</header>
+<main>
+  <div class="notice">
+    <b>使用上の注意：</b>本表は公式ホームページから抽出した第1版です。人事異動・兼務・非常勤・業務応援は更新される可能性があります。院外配布前に、地域連携室・各診療科・広報担当で最新版確認を推奨します。写真未掲載の医師は公式サイトの no image を表示しています。
+  </div>
+  <div class="controls">
+    <div class="search">
+      <input id="q" type="search" placeholder="診療科・医師名・専門分野で検索">
+      <button onclick="window.print()">印刷</button>
+    </div>
+    <nav class="toc"><a href="#総合内科">総合内科<span>16</span></a>
+<a href="#循環器内科">循環器内科<span>8</span></a>
+<a href="#腫瘍・血液内科">腫瘍・血液内科<span>3</span></a>
+<a href="#消化器内科">消化器内科<span>8</span></a>
+<a href="#腎臓内科">腎臓内科<span>7</span></a>
+<a href="#感染症内科">感染症内科<span>4</span></a>
+<a href="#呼吸器内科">呼吸器内科<span>4</span></a>
+<a href="#脳神経内科">脳神経内科<span>3</span></a>
+<a href="#リウマチ・膠原病科">リウマチ・膠原病科<span>6</span></a>
+<a href="#消化器・一般外科">消化器・一般外科<span>14</span></a>
+<a href="#呼吸器外科">呼吸器外科<span>1</span></a>
+<a href="#小児外科">小児外科<span>2</span></a>
+<a href="#乳腺外科">乳腺外科<span>1</span></a>
+<a href="#心臓血管外科">心臓血管外科<span>4</span></a>
+<a href="#脳神経外科">脳神経外科<span>1</span></a>
+<a href="#整形外科">整形外科<span>4</span></a>
+<a href="#形成外科">形成外科<span>5</span></a>
+<a href="#耳鼻咽喉・頭頸部外科">耳鼻咽喉・頭頸部外科<span>3</span></a>
+<a href="#泌尿器科">泌尿器科<span>4</span></a>
+<a href="#小児科">小児科<span>6</span></a>
+<a href="#産科">産科<span>10</span></a>
+<a href="#新生児科（NICU）">新生児科（NICU）<span>7</span></a>
+<a href="#婦人科">婦人科<span>4</span></a>
+<a href="#歯科口腔外科">歯科口腔外科<span>5</span></a>
+<a href="#皮膚科">皮膚科<span>1</span></a>
+<a href="#精神神経科">精神神経科<span>1</span></a>
+<a href="#救命救急センター">救命救急センター<span>8</span></a>
+<a href="#リハビリテーション科">リハビリテーション科<span>1</span></a>
+<a href="#麻酔科">麻酔科<span>8</span></a>
+<a href="#地域ケア科">地域ケア科<span>8</span></a>
+<a href="#集中治療科">集中治療科<span>2</span></a>
+<a href="#放射線診断科">放射線診断科<span>5</span></a>
+<a href="#放射線治療科">放射線治療科<span>2</span></a>
+<a href="#頭蓋顎顔面センター">頭蓋顎顔面センター<span>4</span></a></nav>
+  </div>
+  <section class="cat"><h2>内科部門</h2>
+<section class="dept" id="総合内科"><h3>総合内科 <span>16名</span></h3><div class="cards">
+
+            <article class="card" data-dept="総合内科" data-name="尾原 晴雄">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/1583457469.jpg" alt="尾原 晴雄 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">総合内科</div>
+                <div class="name">尾原 晴雄 <small>先生</small></div>
+                <div class="role">総合内科部長</div>
+                <div class="spec">総合内科</div>
+                <div class="addressee">沖縄県立中部病院 総合内科 尾原 晴雄 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="総合内科" data-name="金城 光代">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/1583457463.jpg" alt="金城 光代 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">総合内科</div>
+                <div class="name">金城 光代 <small>先生</small></div>
+                <div class="role">副院長</div>
+                <div class="spec">総合内科／リウマチ・膠原病</div>
+                <div class="addressee">沖縄県立中部病院 総合内科 金城 光代 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="総合内科" data-name="須藤 航">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/1584000076.jpg" alt="須藤 航 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">総合内科</div>
+                <div class="name">須藤 航 <small>先生</small></div>
+                <div class="role">副部長</div>
+                <div class="spec">総合内科</div>
+                <div class="addressee">沖縄県立中部病院 総合内科 須藤 航 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="総合内科" data-name="矢野 裕之">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/1584000077.jpg" alt="矢野 裕之 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">総合内科</div>
+                <div class="name">矢野 裕之 <small>先生</small></div>
+                <div class="role">医長</div>
+                <div class="spec">総合内科／リウマチ・膠原病</div>
+                <div class="addressee">沖縄県立中部病院 総合内科 矢野 裕之 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="総合内科" data-name="難波 雄亮">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/1583457467.jpg" alt="難波 雄亮 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">総合内科</div>
+                <div class="name">難波 雄亮 <small>先生</small></div>
+                <div class="role">業務応援</div>
+                <div class="spec">総合内科</div>
+                <div class="addressee">沖縄県立中部病院 総合内科 難波 雄亮 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="総合内科" data-name="安谷屋 亮">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2023/07/1688607413.jpg" alt="安谷屋 亮 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">総合内科</div>
+                <div class="name">安谷屋 亮 <small>先生</small></div>
+                <div class="role">役職記載なし</div>
+                <div class="spec">総合内科</div>
+                <div class="addressee">沖縄県立中部病院 総合内科 安谷屋 亮 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="総合内科" data-name="板金 正記">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="板金 正記 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">総合内科</div>
+                <div class="name">板金 正記 <small>先生</small></div>
+                <div class="role">業務応援</div>
+                <div class="spec">総合内科</div>
+                <div class="addressee">沖縄県立中部病院 総合内科 板金 正記 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="総合内科" data-name="幸喜 翔">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="幸喜 翔 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">総合内科</div>
+                <div class="name">幸喜 翔 <small>先生</small></div>
+                <div class="role">役職記載なし</div>
+                <div class="spec">総合内科</div>
+                <div class="addressee">沖縄県立中部病院 総合内科 幸喜 翔 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="総合内科" data-name="照屋 周造">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="照屋 周造 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">総合内科</div>
+                <div class="name">照屋 周造 <small>先生</small></div>
+                <div class="role">役職記載なし</div>
+                <div class="spec">総合内科／腎臓内科</div>
+                <div class="addressee">沖縄県立中部病院 総合内科 照屋 周造 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="総合内科" data-name="原瀬 翔平">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="原瀬 翔平 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">総合内科</div>
+                <div class="name">原瀬 翔平 <small>先生</small></div>
+                <div class="role">業務応援</div>
+                <div class="spec">総合内科</div>
+                <div class="addressee">沖縄県立中部病院 総合内科 原瀬 翔平 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="総合内科" data-name="崎山 広大">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2025/04/1744261834-1.jpg" alt="崎山 広大 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">総合内科</div>
+                <div class="name">崎山 広大 <small>先生</small></div>
+                <div class="role">役職記載なし</div>
+                <div class="spec">総合内科</div>
+                <div class="addressee">沖縄県立中部病院 総合内科 崎山 広大 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="総合内科" data-name="筧 直之">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2025/04/1744338494.jpg" alt="筧 直之 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">総合内科</div>
+                <div class="name">筧 直之 <small>先生</small></div>
+                <div class="role">役職記載なし</div>
+                <div class="spec">総合内科</div>
+                <div class="addressee">沖縄県立中部病院 総合内科 筧 直之 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="総合内科" data-name="下地 遼">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2025/04/1744261835.jpg" alt="下地 遼 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">総合内科</div>
+                <div class="name">下地 遼 <small>先生</small></div>
+                <div class="role">役職記載なし</div>
+                <div class="spec">総合内科</div>
+                <div class="addressee">沖縄県立中部病院 総合内科 下地 遼 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="総合内科" data-name="新村 真人">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2025/04/1744261834.jpg" alt="新村 真人 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">総合内科</div>
+                <div class="name">新村 真人 <small>先生</small></div>
+                <div class="role">役職記載なし</div>
+                <div class="spec">総合内科</div>
+                <div class="addressee">沖縄県立中部病院 総合内科 新村 真人 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="総合内科" data-name="加藤 夕貴">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2025/05/1746153466.jpg" alt="加藤 夕貴 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">総合内科</div>
+                <div class="name">加藤 夕貴 <small>先生</small></div>
+                <div class="role">役職記載なし</div>
+                <div class="spec">総合内科</div>
+                <div class="addressee">沖縄県立中部病院 総合内科 加藤 夕貴 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="総合内科" data-name="徳田 暁拓">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2025/05/1746153468.jpg" alt="徳田 暁拓 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">総合内科</div>
+                <div class="name">徳田 暁拓 <small>先生</small></div>
+                <div class="role">役職記載なし</div>
+                <div class="spec">総合内科</div>
+                <div class="addressee">沖縄県立中部病院 総合内科 徳田 暁拓 先生</div>
+                
+              </div>
+            </article>
+            
+</div></section>
+<section class="dept" id="循環器内科"><h3>循環器内科 <span>8名</span></h3><div class="cards">
+
+            <article class="card" data-dept="循環器内科" data-name="髙橋 孝典">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/04/1585796928.jpg" alt="髙橋 孝典 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">循環器内科</div>
+                <div class="name">髙橋 孝典 <small>先生</small></div>
+                <div class="role">循環器内科部長</div>
+                <div class="spec">循環器内科</div>
+                <div class="addressee">沖縄県立中部病院 循環器内科 髙橋 孝典 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="循環器内科" data-name="和氣 稔">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/04/1585797165.jpg" alt="和氣 稔 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">循環器内科</div>
+                <div class="name">和氣 稔 <small>先生</small></div>
+                <div class="role">循環器内科副部長</div>
+                <div class="spec">循環器内科</div>
+                <div class="addressee">沖縄県立中部病院 循環器内科 和氣 稔 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="循環器内科" data-name="宮城 唯良">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/1583467556.jpg" alt="宮城 唯良 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">循環器内科</div>
+                <div class="name">宮城 唯良 <small>先生</small></div>
+                <div class="role">循環器内科医長</div>
+                <div class="spec">循環器内科</div>
+                <div class="addressee">沖縄県立中部病院 循環器内科 宮城 唯良 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="循環器内科" data-name="仲里 淳">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/1583467558.jpg" alt="仲里 淳 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">循環器内科</div>
+                <div class="name">仲里 淳 <small>先生</small></div>
+                <div class="role">循環器内科医長</div>
+                <div class="spec">循環器内科</div>
+                <div class="addressee">沖縄県立中部病院 循環器内科 仲里 淳 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="循環器内科" data-name="屋宜 宣仁">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/06/1591169807.jpg" alt="屋宜 宣仁 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">循環器内科</div>
+                <div class="name">屋宜 宣仁 <small>先生</small></div>
+                <div class="role">医師</div>
+                <div class="spec">循環器内科</div>
+                <div class="addressee">沖縄県立中部病院 循環器内科 屋宜 宣仁 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="循環器内科" data-name="安里 哲矢">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/1583469909.jpg" alt="安里 哲矢 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">循環器内科</div>
+                <div class="name">安里 哲矢 <small>先生</small></div>
+                <div class="role">医師</div>
+                <div class="spec">循環器内科</div>
+                <div class="addressee">沖縄県立中部病院 循環器内科 安里 哲矢 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="循環器内科" data-name="島袋 祐士">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/1583469911.jpg" alt="島袋 祐士 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">循環器内科</div>
+                <div class="name">島袋 祐士 <small>先生</small></div>
+                <div class="role">医師</div>
+                <div class="spec">循環器内科</div>
+                <div class="addressee">沖縄県立中部病院 循環器内科 島袋 祐士 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="循環器内科" data-name="平良 亘">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2025/04/1745543812.png" alt="平良 亘 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">循環器内科</div>
+                <div class="name">平良 亘 <small>先生</small></div>
+                <div class="role">医師</div>
+                <div class="spec">循環器内科</div>
+                <div class="addressee">沖縄県立中部病院 循環器内科 平良 亘 先生</div>
+                
+              </div>
+            </article>
+            
+</div></section>
+<section class="dept" id="腫瘍・血液内科"><h3>腫瘍・血液内科 <span>3名</span></h3><div class="cards">
+
+            <article class="card" data-dept="腫瘍・血液内科" data-name="朝倉 義崇">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/1583993173.jpg" alt="朝倉 義崇 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">腫瘍・血液内科</div>
+                <div class="name">朝倉 義崇 <small>先生</small></div>
+                <div class="role">腫瘍・血液内科部長</div>
+                <div class="spec">血液内科／腫瘍内科</div>
+                <div class="addressee">沖縄県立中部病院 腫瘍・血液内科 朝倉 義崇 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="腫瘍・血液内科" data-name="吉田 幸生">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/1583993171.jpg" alt="吉田 幸生 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">腫瘍・血液内科</div>
+                <div class="name">吉田 幸生 <small>先生</small></div>
+                <div class="role">腫瘍内科部長</div>
+                <div class="spec">消化器がん／頭頸部がん／希少がん</div>
+                <div class="addressee">沖縄県立中部病院 腫瘍・血液内科 吉田 幸生 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="腫瘍・血液内科" data-name="森 隆弘">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="森 隆弘 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">腫瘍・血液内科</div>
+                <div class="name">森 隆弘 <small>先生</small></div>
+                <div class="role">副部長</div>
+                <div class="spec">腫瘍内科</div>
+                <div class="addressee">沖縄県立中部病院 腫瘍・血液内科 森 隆弘 先生</div>
+                
+              </div>
+            </article>
+            
+</div></section>
+<section class="dept" id="消化器内科"><h3>消化器内科 <span>8名</span></h3><div class="cards">
+
+            <article class="card" data-dept="消化器内科" data-name="久保田 富秋">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/1583996491.jpg" alt="久保田 富秋 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">消化器内科</div>
+                <div class="name">久保田 富秋 <small>先生</small></div>
+                <div class="role">消化器内科部長</div>
+                <div class="spec">消化器内科</div>
+                <div class="addressee">沖縄県立中部病院 消化器内科 久保田 富秋 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="消化器内科" data-name="新城 雅行">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/1583996486.jpg" alt="新城 雅行 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">消化器内科</div>
+                <div class="name">新城 雅行 <small>先生</small></div>
+                <div class="role">消化器内科副部長</div>
+                <div class="spec">消化器内科</div>
+                <div class="addressee">沖縄県立中部病院 消化器内科 新城 雅行 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="消化器内科" data-name="山田 航希">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2025/05/1746668579.jpg" alt="山田 航希 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">消化器内科</div>
+                <div class="name">山田 航希 <small>先生</small></div>
+                <div class="role">業務応援</div>
+                <div class="spec">消化器内科</div>
+                <div class="addressee">沖縄県立中部病院 消化器内科 山田 航希 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="消化器内科" data-name="座喜味 盛哉">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/1583996492.jpg" alt="座喜味 盛哉 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">消化器内科</div>
+                <div class="name">座喜味 盛哉 <small>先生</small></div>
+                <div class="role">医師</div>
+                <div class="spec">消化器内科</div>
+                <div class="addressee">沖縄県立中部病院 消化器内科 座喜味 盛哉 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="消化器内科" data-name="本部 卓也">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/06/1591168904.jpg" alt="本部 卓也 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">消化器内科</div>
+                <div class="name">本部 卓也 <small>先生</small></div>
+                <div class="role">医師</div>
+                <div class="spec">消化器内科</div>
+                <div class="addressee">沖縄県立中部病院 消化器内科 本部 卓也 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="消化器内科" data-name="山腰 晃治">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="山腰 晃治 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">消化器内科</div>
+                <div class="name">山腰 晃治 <small>先生</small></div>
+                <div class="role">業務応援</div>
+                <div class="spec">消化器内科</div>
+                <div class="addressee">沖縄県立中部病院 消化器内科 山腰 晃治 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="消化器内科" data-name="平良 香織">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="平良 香織 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">消化器内科</div>
+                <div class="name">平良 香織 <small>先生</small></div>
+                <div class="role">医師</div>
+                <div class="spec">消化器内科</div>
+                <div class="addressee">沖縄県立中部病院 消化器内科 平良 香織 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="消化器内科" data-name="山﨑 裕二">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="山﨑 裕二 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">消化器内科</div>
+                <div class="name">山﨑 裕二 <small>先生</small></div>
+                <div class="role">医師</div>
+                <div class="spec">消化器内科</div>
+                <div class="addressee">沖縄県立中部病院 消化器内科 山﨑 裕二 先生</div>
+                
+              </div>
+            </article>
+            
+</div></section>
+<section class="dept" id="腎臓内科"><h3>腎臓内科 <span>7名</span></h3><div class="cards">
+
+            <article class="card" data-dept="腎臓内科" data-name="耒田 善彦">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/1584000074.jpg" alt="耒田 善彦 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">腎臓内科</div>
+                <div class="name">耒田 善彦 <small>先生</small></div>
+                <div class="role">役職記載なし</div>
+                <div class="spec">腎臓内科</div>
+                <div class="addressee">沖縄県立中部病院 腎臓内科 耒田 善彦 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="腎臓内科" data-name="芝池 庸仁">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/1584000079.jpg" alt="芝池 庸仁 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">腎臓内科</div>
+                <div class="name">芝池 庸仁 <small>先生</small></div>
+                <div class="role">腎臓内科部長</div>
+                <div class="spec">腎臓内科</div>
+                <div class="addressee">沖縄県立中部病院 腎臓内科 芝池 庸仁 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="腎臓内科" data-name="照屋 周造">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="照屋 周造 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">腎臓内科</div>
+                <div class="name">照屋 周造 <small>先生</small></div>
+                <div class="role">医師</div>
+                <div class="spec">腎臓内科</div>
+                <div class="addressee">沖縄県立中部病院 腎臓内科 照屋 周造 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="腎臓内科" data-name="伊是名 純弥">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="伊是名 純弥 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">腎臓内科</div>
+                <div class="name">伊是名 純弥 <small>先生</small></div>
+                <div class="role">医師</div>
+                <div class="spec">腎臓内科</div>
+                <div class="addressee">沖縄県立中部病院 腎臓内科 伊是名 純弥 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="腎臓内科" data-name="岩橋 紗良">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="岩橋 紗良 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">腎臓内科</div>
+                <div class="name">岩橋 紗良 <small>先生</small></div>
+                <div class="role">医師</div>
+                <div class="spec">腎臓内科</div>
+                <div class="addressee">沖縄県立中部病院 腎臓内科 岩橋 紗良 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="腎臓内科" data-name="與那覇 智貴">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="與那覇 智貴 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">腎臓内科</div>
+                <div class="name">與那覇 智貴 <small>先生</small></div>
+                <div class="role">医師</div>
+                <div class="spec">腎臓内科</div>
+                <div class="addressee">沖縄県立中部病院 腎臓内科 與那覇 智貴 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="腎臓内科" data-name="遠藤 俊祐">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="遠藤 俊祐 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">腎臓内科</div>
+                <div class="name">遠藤 俊祐 <small>先生</small></div>
+                <div class="role">医師</div>
+                <div class="spec">腎臓内科</div>
+                <div class="addressee">沖縄県立中部病院 腎臓内科 遠藤 俊祐 先生</div>
+                
+              </div>
+            </article>
+            
+</div></section>
+<section class="dept" id="感染症内科"><h3>感染症内科 <span>4名</span></h3><div class="cards">
+
+            <article class="card" data-dept="感染症内科" data-name="椎木 創一">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/1584062164.jpg" alt="椎木 創一 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">感染症内科</div>
+                <div class="name">椎木 創一 <small>先生</small></div>
+                <div class="role">感染症内科部長</div>
+                <div class="spec">感染症内科</div>
+                <div class="addressee">沖縄県立中部病院 感染症内科 椎木 創一 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="感染症内科" data-name="高山 義浩">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/1584062166.jpg" alt="高山 義浩 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">感染症内科</div>
+                <div class="name">高山 義浩 <small>先生</small></div>
+                <div class="role">医師</div>
+                <div class="spec">感染症内科</div>
+                <div class="addressee">沖縄県立中部病院 感染症内科 高山 義浩 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="感染症内科" data-name="髙倉 俊一">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/1584062168.jpg" alt="髙倉 俊一 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">感染症内科</div>
+                <div class="name">髙倉 俊一 <small>先生</small></div>
+                <div class="role">医師</div>
+                <div class="spec">感染症内科</div>
+                <div class="addressee">沖縄県立中部病院 感染症内科 髙倉 俊一 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="感染症内科" data-name="松岡 友樹">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2025/04/1744591048.jpg" alt="松岡 友樹 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">感染症内科</div>
+                <div class="name">松岡 友樹 <small>先生</small></div>
+                <div class="role">医師</div>
+                <div class="spec">感染症内科</div>
+                <div class="addressee">沖縄県立中部病院 感染症内科 松岡 友樹 先生</div>
+                
+              </div>
+            </article>
+            
+</div></section>
+<section class="dept" id="呼吸器内科"><h3>呼吸器内科 <span>4名</span></h3><div class="cards">
+
+            <article class="card" data-dept="呼吸器内科" data-name="喜舎場 朝雄">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/1584066571.jpg" alt="喜舎場 朝雄 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">呼吸器内科</div>
+                <div class="name">喜舎場 朝雄 <small>先生</small></div>
+                <div class="role">呼吸器内科部長</div>
+                <div class="spec">呼吸器内科</div>
+                <div class="addressee">沖縄県立中部病院 呼吸器内科 喜舎場 朝雄 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="呼吸器内科" data-name="長野 宏昭">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/1584066575.jpg" alt="長野 宏昭 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">呼吸器内科</div>
+                <div class="name">長野 宏昭 <small>先生</small></div>
+                <div class="role">業務応援</div>
+                <div class="spec">呼吸器内科</div>
+                <div class="addressee">沖縄県立中部病院 呼吸器内科 長野 宏昭 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="呼吸器内科" data-name="比嘉 真理子">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="比嘉 真理子 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">呼吸器内科</div>
+                <div class="name">比嘉 真理子 <small>先生</small></div>
+                <div class="role">医師</div>
+                <div class="spec">呼吸器内科</div>
+                <div class="addressee">沖縄県立中部病院 呼吸器内科 比嘉 真理子 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="呼吸器内科" data-name="中平 皓太">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="中平 皓太 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">呼吸器内科</div>
+                <div class="name">中平 皓太 <small>先生</small></div>
+                <div class="role">医師</div>
+                <div class="spec">呼吸器内科</div>
+                <div class="addressee">沖縄県立中部病院 呼吸器内科 中平 皓太 先生</div>
+                
+              </div>
+            </article>
+            
+</div></section>
+<section class="dept" id="脳神経内科"><h3>脳神経内科 <span>3名</span></h3><div class="cards">
+
+            <article class="card" data-dept="脳神経内科" data-name="金城 正高">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/1584069901.jpg" alt="金城 正高 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">脳神経内科</div>
+                <div class="name">金城 正高 <small>先生</small></div>
+                <div class="role">脳神経内科部長</div>
+                <div class="spec">脳神経内科</div>
+                <div class="addressee">沖縄県立中部病院 脳神経内科 金城 正高 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="脳神経内科" data-name="西平 靖">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2022/05/1651469972.jpg" alt="西平 靖 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">脳神経内科</div>
+                <div class="name">西平 靖 <small>先生</small></div>
+                <div class="role">医師</div>
+                <div class="spec">脳神経内科</div>
+                <div class="addressee">沖縄県立中部病院 脳神経内科 西平 靖 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="脳神経内科" data-name="井口 正寛">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="井口 正寛 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">脳神経内科</div>
+                <div class="name">井口 正寛 <small>先生</small></div>
+                <div class="role">医師</div>
+                <div class="spec">脳神経内科</div>
+                <div class="addressee">沖縄県立中部病院 脳神経内科 井口 正寛 先生</div>
+                
+              </div>
+            </article>
+            
+</div></section>
+<section class="dept" id="リウマチ・膠原病科"><h3>リウマチ・膠原病科 <span>6名</span></h3><div class="cards">
+
+            <article class="card" data-dept="リウマチ・膠原病科" data-name="金城 光代">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/1583457463.jpg" alt="金城 光代 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">リウマチ・膠原病科</div>
+                <div class="name">金城 光代 <small>先生</small></div>
+                <div class="role">副院長</div>
+                <div class="spec">リウマチ・膠原病科</div>
+                <div class="addressee">沖縄県立中部病院 リウマチ・膠原病科 金城 光代 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="リウマチ・膠原病科" data-name="矢野 裕之">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/1584072331.jpg" alt="矢野 裕之 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">リウマチ・膠原病科</div>
+                <div class="name">矢野 裕之 <small>先生</small></div>
+                <div class="role">医長</div>
+                <div class="spec">リウマチ・膠原病科</div>
+                <div class="addressee">沖縄県立中部病院 リウマチ・膠原病科 矢野 裕之 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="リウマチ・膠原病科" data-name="須藤 航">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/1584072330.jpg" alt="須藤 航 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">リウマチ・膠原病科</div>
+                <div class="name">須藤 航 <small>先生</small></div>
+                <div class="role">副部長</div>
+                <div class="spec">リウマチ・膠原病科</div>
+                <div class="addressee">沖縄県立中部病院 リウマチ・膠原病科 須藤 航 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="リウマチ・膠原病科" data-name="中西 研輔">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/1584072329.jpg" alt="中西 研輔 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">リウマチ・膠原病科</div>
+                <div class="name">中西 研輔 <small>先生</small></div>
+                <div class="role">医師</div>
+                <div class="spec">リウマチ・膠原病科</div>
+                <div class="addressee">沖縄県立中部病院 リウマチ・膠原病科 中西 研輔 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="リウマチ・膠原病科" data-name="照屋 周造">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="照屋 周造 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">リウマチ・膠原病科</div>
+                <div class="name">照屋 周造 <small>先生</small></div>
+                <div class="role">医師</div>
+                <div class="spec">リウマチ・膠原病科</div>
+                <div class="addressee">沖縄県立中部病院 リウマチ・膠原病科 照屋 周造 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="リウマチ・膠原病科" data-name="崎山 広大">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2025/04/1744261834-1.jpg" alt="崎山 広大 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">リウマチ・膠原病科</div>
+                <div class="name">崎山 広大 <small>先生</small></div>
+                <div class="role">医師</div>
+                <div class="spec">リウマチ・膠原病科</div>
+                <div class="addressee">沖縄県立中部病院 リウマチ・膠原病科 崎山 広大 先生</div>
+                
+              </div>
+            </article>
+            
+</div></section>
+</section>
+<section class="cat"><h2>外科部門</h2>
+<section class="dept" id="消化器・一般外科"><h3>消化器・一般外科 <span>14名</span></h3><div class="cards">
+
+            <article class="card" data-dept="消化器・一般外科" data-name="伊江 将史">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2021/09/1632722174.jpg" alt="伊江 将史 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">消化器・一般外科</div>
+                <div class="name">伊江 将史 <small>先生</small></div>
+                <div class="role">外科部長</div>
+                <div class="spec">消化器がん／消化器・一般外科／内視鏡外科</div>
+                <div class="addressee">沖縄県立中部病院 消化器・一般外科 伊江 将史 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="消化器・一般外科" data-name="桂 守弘">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2025/09/1759120325.jpg" alt="桂 守弘 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">消化器・一般外科</div>
+                <div class="name">桂 守弘 <small>先生</small></div>
+                <div class="role">外科副部長</div>
+                <div class="spec">一般・消化器外科</div>
+                <div class="addressee">沖縄県立中部病院 消化器・一般外科 桂 守弘 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="消化器・一般外科" data-name="加藤 崇">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/1584074232.jpg" alt="加藤 崇 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">消化器・一般外科</div>
+                <div class="name">加藤 崇 <small>先生</small></div>
+                <div class="role">外科医長</div>
+                <div class="spec">一般外科／呼吸器外科／内分泌外科</div>
+                <div class="addressee">沖縄県立中部病院 消化器・一般外科 加藤 崇 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="消化器・一般外科" data-name="砂川 一哉">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2021/09/1632722158.jpg" alt="砂川 一哉 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">消化器・一般外科</div>
+                <div class="name">砂川 一哉 <small>先生</small></div>
+                <div class="role">乳腺外科部長</div>
+                <div class="spec">乳腺・甲状腺外科</div>
+                <div class="addressee">沖縄県立中部病院 消化器・一般外科 砂川 一哉 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="消化器・一般外科" data-name="窪田 忠夫">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="窪田 忠夫 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">消化器・一般外科</div>
+                <div class="name">窪田 忠夫 <small>先生</small></div>
+                <div class="role">外科医師</div>
+                <div class="spec">外科全般／腹腔鏡手術／胸腔鏡手術</div>
+                <div class="addressee">沖縄県立中部病院 消化器・一般外科 窪田 忠夫 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="消化器・一般外科" data-name="古澤 慎也">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="古澤 慎也 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">消化器・一般外科</div>
+                <div class="name">古澤 慎也 <small>先生</small></div>
+                <div class="role">医師（外科）</div>
+                <div class="spec">消化器・一般外科</div>
+                <div class="addressee">沖縄県立中部病院 消化器・一般外科 古澤 慎也 先生</div>
+                <p class="note">プロフィール欄掲載</p>
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="消化器・一般外科" data-name="森 祐太">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2024/05/1716532929.jpg" alt="森 祐太 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">消化器・一般外科</div>
+                <div class="name">森 祐太 <small>先生</small></div>
+                <div class="role">医師</div>
+                <div class="spec">一般外科</div>
+                <div class="addressee">沖縄県立中部病院 消化器・一般外科 森 祐太 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="消化器・一般外科" data-name="楠山 航">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2026/06/1780905373.png" alt="楠山 航 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">消化器・一般外科</div>
+                <div class="name">楠山 航 <small>先生</small></div>
+                <div class="role">医師</div>
+                <div class="spec">一般外科</div>
+                <div class="addressee">沖縄県立中部病院 消化器・一般外科 楠山 航 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="消化器・一般外科" data-name="小芝 弘慈">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="小芝 弘慈 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">消化器・一般外科</div>
+                <div class="name">小芝 弘慈 <small>先生</small></div>
+                <div class="role">外科専攻医</div>
+                <div class="spec">一般外科</div>
+                <div class="addressee">沖縄県立中部病院 消化器・一般外科 小芝 弘慈 先生</div>
+                <p class="note">プロフィール欄掲載</p>
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="消化器・一般外科" data-name="桑江 一穂">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2024/05/1716532925.jpg" alt="桑江 一穂 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">消化器・一般外科</div>
+                <div class="name">桑江 一穂 <small>先生</small></div>
+                <div class="role">専攻医</div>
+                <div class="spec">一般外科</div>
+                <div class="addressee">沖縄県立中部病院 消化器・一般外科 桑江 一穂 先生</div>
+                <p class="note">プロフィール欄掲載</p>
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="消化器・一般外科" data-name="鈴木 茉月">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="鈴木 茉月 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">消化器・一般外科</div>
+                <div class="name">鈴木 茉月 <small>先生</small></div>
+                <div class="role">専攻医</div>
+                <div class="spec">一般外科</div>
+                <div class="addressee">沖縄県立中部病院 消化器・一般外科 鈴木 茉月 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="消化器・一般外科" data-name="三輪 利咲">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="三輪 利咲 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">消化器・一般外科</div>
+                <div class="name">三輪 利咲 <small>先生</small></div>
+                <div class="role">専攻医</div>
+                <div class="spec">一般外科</div>
+                <div class="addressee">沖縄県立中部病院 消化器・一般外科 三輪 利咲 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="消化器・一般外科" data-name="岳原 斗夢">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="岳原 斗夢 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">消化器・一般外科</div>
+                <div class="name">岳原 斗夢 <small>先生</small></div>
+                <div class="role">専攻医</div>
+                <div class="spec">一般外科</div>
+                <div class="addressee">沖縄県立中部病院 消化器・一般外科 岳原 斗夢 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="消化器・一般外科" data-name="小島 克司">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2026/06/1780536986.png" alt="小島 克司 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">消化器・一般外科</div>
+                <div class="name">小島 克司 <small>先生</small></div>
+                <div class="role">専攻医</div>
+                <div class="spec">一般外科</div>
+                <div class="addressee">沖縄県立中部病院 消化器・一般外科 小島 克司 先生</div>
+                
+              </div>
+            </article>
+            
+</div></section>
+<section class="dept" id="呼吸器外科"><h3>呼吸器外科 <span>1名</span></h3><div class="cards">
+
+            <article class="card" data-dept="呼吸器外科" data-name="加藤 崇">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/1584074232.jpg" alt="加藤 崇 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">呼吸器外科</div>
+                <div class="name">加藤 崇 <small>先生</small></div>
+                <div class="role">外科医長</div>
+                <div class="spec">一般外科／呼吸器外科／内分泌外科</div>
+                <div class="addressee">沖縄県立中部病院 呼吸器外科 加藤 崇 先生</div>
+                
+              </div>
+            </article>
+            
+</div></section>
+<section class="dept" id="小児外科"><h3>小児外科 <span>2名</span></h3><div class="cards">
+
+            <article class="card" data-dept="小児外科" data-name="福里 吉充">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="福里 吉充 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">小児外科</div>
+                <div class="name">福里 吉充 <small>先生</small></div>
+                <div class="role">小児外科部長</div>
+                <div class="spec">小児外科</div>
+                <div class="addressee">沖縄県立中部病院 小児外科 福里 吉充 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="小児外科" data-name="桂 守弘">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/1584074233.jpg" alt="桂 守弘 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">小児外科</div>
+                <div class="name">桂 守弘 <small>先生</small></div>
+                <div class="role">外科副部長</div>
+                <div class="spec">一般・消化器外科／小児外科</div>
+                <div class="addressee">沖縄県立中部病院 小児外科 桂 守弘 先生</div>
+                
+              </div>
+            </article>
+            
+</div></section>
+<section class="dept" id="乳腺外科"><h3>乳腺外科 <span>1名</span></h3><div class="cards">
+
+            <article class="card" data-dept="乳腺外科" data-name="砂川 一哉">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/1584074228.jpg" alt="砂川 一哉 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">乳腺外科</div>
+                <div class="name">砂川 一哉 <small>先生</small></div>
+                <div class="role">乳腺外科部長</div>
+                <div class="spec">乳腺・甲状腺外科</div>
+                <div class="addressee">沖縄県立中部病院 乳腺外科 砂川 一哉 先生</div>
+                
+              </div>
+            </article>
+            
+</div></section>
+<section class="dept" id="心臓血管外科"><h3>心臓血管外科 <span>4名</span></h3><div class="cards">
+
+            <article class="card" data-dept="心臓血管外科" data-name="天願 俊穂">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/1584084046.jpg" alt="天願 俊穂 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">心臓血管外科</div>
+                <div class="name">天願 俊穂 <small>先生</small></div>
+                <div class="role">院長</div>
+                <div class="spec">心臓血管外科</div>
+                <div class="addressee">沖縄県立中部病院 心臓血管外科 天願 俊穂 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="心臓血管外科" data-name="伊志嶺 徹">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/1584084038.jpg" alt="伊志嶺 徹 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">心臓血管外科</div>
+                <div class="name">伊志嶺 徹 <small>先生</small></div>
+                <div class="role">心臓血管外科部長</div>
+                <div class="spec">心臓血管外科</div>
+                <div class="addressee">沖縄県立中部病院 心臓血管外科 伊志嶺 徹 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="心臓血管外科" data-name="谷口 直樹">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2021/02/1614158993.jpg" alt="谷口 直樹 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">心臓血管外科</div>
+                <div class="name">谷口 直樹 <small>先生</small></div>
+                <div class="role">心臓血管外科副部長</div>
+                <div class="spec">心臓血管外科</div>
+                <div class="addressee">沖縄県立中部病院 心臓血管外科 谷口 直樹 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="心臓血管外科" data-name="渡邊 雄太">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2025/01/1736388304.png" alt="渡邊 雄太 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">心臓血管外科</div>
+                <div class="name">渡邊 雄太 <small>先生</small></div>
+                <div class="role">心臓血管外科医師</div>
+                <div class="spec">心臓血管外科</div>
+                <div class="addressee">沖縄県立中部病院 心臓血管外科 渡邊 雄太 先生</div>
+                
+              </div>
+            </article>
+            
+</div></section>
+<section class="dept" id="脳神経外科"><h3>脳神経外科 <span>1名</span></h3><div class="cards">
+
+            <article class="card" data-dept="脳神経外科" data-name="石川 泰成">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/1584089280.jpg" alt="石川 泰成 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">脳神経外科</div>
+                <div class="name">石川 泰成 <small>先生</small></div>
+                <div class="role">脳神経外科部長</div>
+                <div class="spec">脳神経外科</div>
+                <div class="addressee">沖縄県立中部病院 脳神経外科 石川 泰成 先生</div>
+                
+              </div>
+            </article>
+            
+</div></section>
+<section class="dept" id="整形外科"><h3>整形外科 <span>4名</span></h3><div class="cards">
+
+            <article class="card" data-dept="整形外科" data-name="普天間 朝拓">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2024/05/1715905818.jpg" alt="普天間 朝拓 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">整形外科</div>
+                <div class="name">普天間 朝拓 <small>先生</small></div>
+                <div class="role">整形外科部長</div>
+                <div class="spec">整形外科</div>
+                <div class="addressee">沖縄県立中部病院 整形外科 普天間 朝拓 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="整形外科" data-name="斎藤 俊輔">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2025/05/1747121352.jpg" alt="斎藤 俊輔 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">整形外科</div>
+                <div class="name">斎藤 俊輔 <small>先生</small></div>
+                <div class="role">医師</div>
+                <div class="spec">整形外科</div>
+                <div class="addressee">沖縄県立中部病院 整形外科 斎藤 俊輔 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="整形外科" data-name="當山 全哉">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="當山 全哉 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">整形外科</div>
+                <div class="name">當山 全哉 <small>先生</small></div>
+                <div class="role">医師</div>
+                <div class="spec">整形外科</div>
+                <div class="addressee">沖縄県立中部病院 整形外科 當山 全哉 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="整形外科" data-name="池間 知里">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="池間 知里 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">整形外科</div>
+                <div class="name">池間 知里 <small>先生</small></div>
+                <div class="role">医師</div>
+                <div class="spec">整形外科</div>
+                <div class="addressee">沖縄県立中部病院 整形外科 池間 知里 先生</div>
+                
+              </div>
+            </article>
+            
+</div></section>
+<section class="dept" id="形成外科"><h3>形成外科 <span>5名</span></h3><div class="cards">
+
+            <article class="card" data-dept="形成外科" data-name="今泉 督">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2026/04/1776219605.png" alt="今泉 督 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">形成外科</div>
+                <div class="name">今泉 督 <small>先生</small></div>
+                <div class="role">役職記載なし</div>
+                <div class="spec">形成外科</div>
+                <div class="addressee">沖縄県立中部病院 形成外科 今泉 督 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="形成外科" data-name="豊田 嘉瑛">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2022/04/1650855119.png" alt="豊田 嘉瑛 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">形成外科</div>
+                <div class="name">豊田 嘉瑛 <small>先生</small></div>
+                <div class="role">医員</div>
+                <div class="spec">形成外科</div>
+                <div class="addressee">沖縄県立中部病院 形成外科 豊田 嘉瑛 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="形成外科" data-name="浦田 英樹">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2025/05/1747282440.jpg" alt="浦田 英樹 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">形成外科</div>
+                <div class="name">浦田 英樹 <small>先生</small></div>
+                <div class="role">医員</div>
+                <div class="spec">性別不合</div>
+                <div class="addressee">沖縄県立中部病院 形成外科 浦田 英樹 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="形成外科" data-name="江村 堂">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="江村 堂 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">形成外科</div>
+                <div class="name">江村 堂 <small>先生</small></div>
+                <div class="role">形成外科医</div>
+                <div class="spec">形成外科一般</div>
+                <div class="addressee">沖縄県立中部病院 形成外科 江村 堂 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="形成外科" data-name="藤谷 奈央">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2026/05/1779768852.png" alt="藤谷 奈央 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">形成外科</div>
+                <div class="name">藤谷 奈央 <small>先生</small></div>
+                <div class="role">後期研修医</div>
+                <div class="spec">形成外科</div>
+                <div class="addressee">沖縄県立中部病院 形成外科 藤谷 奈央 先生</div>
+                
+              </div>
+            </article>
+            
+</div></section>
+<section class="dept" id="耳鼻咽喉・頭頸部外科"><h3>耳鼻咽喉・頭頸部外科 <span>3名</span></h3><div class="cards">
+
+            <article class="card" data-dept="耳鼻咽喉・頭頸部外科" data-name="須藤 敏">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/1584329790.jpg" alt="須藤 敏 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">耳鼻咽喉・頭頸部外科</div>
+                <div class="name">須藤 敏 <small>先生</small></div>
+                <div class="role">耳鼻咽喉・頭頸部外科部長</div>
+                <div class="spec">頭頸部腫瘍／小児耳鼻咽喉科</div>
+                <div class="addressee">沖縄県立中部病院 耳鼻咽喉・頭頸部外科 須藤 敏 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="耳鼻咽喉・頭頸部外科" data-name="又吉 健太郎">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="又吉 健太郎 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">耳鼻咽喉・頭頸部外科</div>
+                <div class="name">又吉 健太郎 <small>先生</small></div>
+                <div class="role">医師</div>
+                <div class="spec">耳鼻咽喉科・頭頸部外科</div>
+                <div class="addressee">沖縄県立中部病院 耳鼻咽喉・頭頸部外科 又吉 健太郎 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="耳鼻咽喉・頭頸部外科" data-name="野澤 圭">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="野澤 圭 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">耳鼻咽喉・頭頸部外科</div>
+                <div class="name">野澤 圭 <small>先生</small></div>
+                <div class="role">医師</div>
+                <div class="spec">耳鼻咽喉科・頭頸部外科</div>
+                <div class="addressee">沖縄県立中部病院 耳鼻咽喉・頭頸部外科 野澤 圭 先生</div>
+                
+              </div>
+            </article>
+            
+</div></section>
+<section class="dept" id="泌尿器科"><h3>泌尿器科 <span>4名</span></h3><div class="cards">
+
+            <article class="card" data-dept="泌尿器科" data-name="島袋 修一">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="島袋 修一 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">泌尿器科</div>
+                <div class="name">島袋 修一 <small>先生</small></div>
+                <div class="role">泌尿器科部長</div>
+                <div class="spec">泌尿器一般／腎移植</div>
+                <div class="addressee">沖縄県立中部病院 泌尿器科 島袋 修一 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="泌尿器科" data-name="川合 志奈">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="川合 志奈 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">泌尿器科</div>
+                <div class="name">川合 志奈 <small>先生</small></div>
+                <div class="role">非常勤</div>
+                <div class="spec">小児泌尿器</div>
+                <div class="addressee">沖縄県立中部病院 泌尿器科 川合 志奈 先生</div>
+                <p class="note">沖縄県立南部医療センター・こども医療センター所属</p>
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="泌尿器科" data-name="田崎 新資">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2024/05/1716439807.jpg" alt="田崎 新資 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">泌尿器科</div>
+                <div class="name">田崎 新資 <small>先生</small></div>
+                <div class="role">医長</div>
+                <div class="spec">腎移植／内視鏡手術／ロボット支援手術</div>
+                <div class="addressee">沖縄県立中部病院 泌尿器科 田崎 新資 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="泌尿器科" data-name="渡邉 舟貴">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2026/05/1779086220.png" alt="渡邉 舟貴 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">泌尿器科</div>
+                <div class="name">渡邉 舟貴 <small>先生</small></div>
+                <div class="role">医師</div>
+                <div class="spec">泌尿器一般／小児泌尿器</div>
+                <div class="addressee">沖縄県立中部病院 泌尿器科 渡邉 舟貴 先生</div>
+                
+              </div>
+            </article>
+            
+</div></section>
+</section>
+<section class="cat"><h2>小児・周産期・産婦人科部門</h2>
+<section class="dept" id="小児科"><h3>小児科 <span>6名</span></h3><div class="cards">
+
+            <article class="card" data-dept="小児科" data-name="金城 さおり">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="金城 さおり 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">小児科</div>
+                <div class="name">金城 さおり <small>先生</small></div>
+                <div class="role">小児科部長</div>
+                <div class="spec">小児内分泌／小児科一般</div>
+                <div class="addressee">沖縄県立中部病院 小児科 金城 さおり 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="小児科" data-name="又吉 慶">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="又吉 慶 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">小児科</div>
+                <div class="name">又吉 慶 <small>先生</small></div>
+                <div class="role">副部長</div>
+                <div class="spec">小児内分泌／小児科一般／救急</div>
+                <div class="addressee">沖縄県立中部病院 小児科 又吉 慶 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="小児科" data-name="辻 泰輔">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="辻 泰輔 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">小児科</div>
+                <div class="name">辻 泰輔 <small>先生</small></div>
+                <div class="role">副部長</div>
+                <div class="spec">アレルギー／小児科一般</div>
+                <div class="addressee">沖縄県立中部病院 小児科 辻 泰輔 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="小児科" data-name="荒木 かほる">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/06/1591167600.jpg" alt="荒木 かほる 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">小児科</div>
+                <div class="name">荒木 かほる <small>先生</small></div>
+                <div class="role">小児科</div>
+                <div class="spec">小児科一般／小児感染症</div>
+                <div class="addressee">沖縄県立中部病院 小児科 荒木 かほる 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="小児科" data-name="江花 涼">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="江花 涼 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">小児科</div>
+                <div class="name">江花 涼 <small>先生</small></div>
+                <div class="role">医員</div>
+                <div class="spec">消化器</div>
+                <div class="addressee">沖縄県立中部病院 小児科 江花 涼 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="小児科" data-name="長元 詩央">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="長元 詩央 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">小児科</div>
+                <div class="name">長元 詩央 <small>先生</small></div>
+                <div class="role">医員</div>
+                <div class="spec">小児科一般／小児内分泌</div>
+                <div class="addressee">沖縄県立中部病院 小児科 長元 詩央 先生</div>
+                
+              </div>
+            </article>
+            
+</div></section>
+<section class="dept" id="産科"><h3>産科 <span>10名</span></h3><div class="cards">
+
+            <article class="card" data-dept="産科" data-name="橋口 幹夫">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/10/1602211088.jpg" alt="橋口 幹夫 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">産科</div>
+                <div class="name">橋口 幹夫 <small>先生</small></div>
+                <div class="role">副院長</div>
+                <div class="spec">産科／医療安全</div>
+                <div class="addressee">沖縄県立中部病院 産科 橋口 幹夫 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="産科" data-name="金城 国仁">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/10/1602211087.jpg" alt="金城 国仁 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">産科</div>
+                <div class="name">金城 国仁 <small>先生</small></div>
+                <div class="role">産科副部長</div>
+                <div class="spec">産科</div>
+                <div class="addressee">沖縄県立中部病院 産科 金城 国仁 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="産科" data-name="大畑 尚子">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="大畑 尚子 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">産科</div>
+                <div class="name">大畑 尚子 <small>先生</small></div>
+                <div class="role">産科部長</div>
+                <div class="spec">周産期／臨床遺伝</div>
+                <div class="addressee">沖縄県立中部病院 産科 大畑 尚子 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="産科" data-name="小松 泰生">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="小松 泰生 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">産科</div>
+                <div class="name">小松 泰生 <small>先生</small></div>
+                <div class="role">役職記載なし</div>
+                <div class="spec">産科</div>
+                <div class="addressee">沖縄県立中部病院 産科 小松 泰生 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="産科" data-name="山根 若菜">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="山根 若菜 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">産科</div>
+                <div class="name">山根 若菜 <small>先生</small></div>
+                <div class="role">役職記載なし</div>
+                <div class="spec">産科</div>
+                <div class="addressee">沖縄県立中部病院 産科 山根 若菜 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="産科" data-name="大橋 容子">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="大橋 容子 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">産科</div>
+                <div class="name">大橋 容子 <small>先生</small></div>
+                <div class="role">役職記載なし</div>
+                <div class="spec">産科／臨床遺伝</div>
+                <div class="addressee">沖縄県立中部病院 産科 大橋 容子 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="産科" data-name="林 伯宣">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="林 伯宣 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">産科</div>
+                <div class="name">林 伯宣 <small>先生</small></div>
+                <div class="role">役職記載なし</div>
+                <div class="spec">産科</div>
+                <div class="addressee">沖縄県立中部病院 産科 林 伯宣 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="産科" data-name="濱川 伯楽">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="濱川 伯楽 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">産科</div>
+                <div class="name">濱川 伯楽 <small>先生</small></div>
+                <div class="role">産婦人科医師</div>
+                <div class="spec">周産期</div>
+                <div class="addressee">沖縄県立中部病院 産科 濱川 伯楽 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="産科" data-name="片山 智史">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="片山 智史 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">産科</div>
+                <div class="name">片山 智史 <small>先生</small></div>
+                <div class="role">医師</div>
+                <div class="spec">産婦人科</div>
+                <div class="addressee">沖縄県立中部病院 産科 片山 智史 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="産科" data-name="藤本 拓也">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="藤本 拓也 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">産科</div>
+                <div class="name">藤本 拓也 <small>先生</small></div>
+                <div class="role">役職記載なし</div>
+                <div class="spec">産科</div>
+                <div class="addressee">沖縄県立中部病院 産科 藤本 拓也 先生</div>
+                
+              </div>
+            </article>
+            
+</div></section>
+<section class="dept" id="新生児科（NICU）"><h3>新生児科（NICU） <span>7名</span></h3><div class="cards">
+
+            <article class="card" data-dept="新生児科（NICU）" data-name="源川 隆一">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="源川 隆一 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">新生児科（NICU）</div>
+                <div class="name">源川 隆一 <small>先生</small></div>
+                <div class="role">新生児内科部長</div>
+                <div class="spec">新生児科</div>
+                <div class="addressee">沖縄県立中部病院 新生児科（NICU） 源川 隆一 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="新生児科（NICU）" data-name="木里 頼子">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="木里 頼子 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">新生児科（NICU）</div>
+                <div class="name">木里 頼子 <small>先生</small></div>
+                <div class="role">新生児内科副部長</div>
+                <div class="spec">新生児科</div>
+                <div class="addressee">沖縄県立中部病院 新生児科（NICU） 木里 頼子 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="新生児科（NICU）" data-name="真喜屋 智子">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="真喜屋 智子 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">新生児科（NICU）</div>
+                <div class="name">真喜屋 智子 <small>先生</small></div>
+                <div class="role">新生児内科副部長</div>
+                <div class="spec">新生児科</div>
+                <div class="addressee">沖縄県立中部病院 新生児科（NICU） 真喜屋 智子 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="新生児科（NICU）" data-name="新嘉喜 映佳">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="新嘉喜 映佳 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">新生児科（NICU）</div>
+                <div class="name">新嘉喜 映佳 <small>先生</small></div>
+                <div class="role">新生児医長</div>
+                <div class="spec">新生児科</div>
+                <div class="addressee">沖縄県立中部病院 新生児科（NICU） 新嘉喜 映佳 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="新生児科（NICU）" data-name="白川 忠信">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="白川 忠信 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">新生児科（NICU）</div>
+                <div class="name">白川 忠信 <small>先生</small></div>
+                <div class="role">新生児内科医師</div>
+                <div class="spec">新生児科</div>
+                <div class="addressee">沖縄県立中部病院 新生児科（NICU） 白川 忠信 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="新生児科（NICU）" data-name="町田 修平">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="町田 修平 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">新生児科（NICU）</div>
+                <div class="name">町田 修平 <small>先生</small></div>
+                <div class="role">新生児内科医師</div>
+                <div class="spec">新生児科</div>
+                <div class="addressee">沖縄県立中部病院 新生児科（NICU） 町田 修平 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="新生児科（NICU）" data-name="小林 涼">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2026/05/1779155786.png" alt="小林 涼 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">新生児科（NICU）</div>
+                <div class="name">小林 涼 <small>先生</small></div>
+                <div class="role">新生児内科医師</div>
+                <div class="spec">新生児科</div>
+                <div class="addressee">沖縄県立中部病院 新生児科（NICU） 小林 涼 先生</div>
+                
+              </div>
+            </article>
+            
+</div></section>
+<section class="dept" id="婦人科"><h3>婦人科 <span>4名</span></h3><div class="cards">
+
+            <article class="card" data-dept="婦人科" data-name="高橋 慶行">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/10/1601890149.jpg" alt="高橋 慶行 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">婦人科</div>
+                <div class="name">高橋 慶行 <small>先生</small></div>
+                <div class="role">婦人科副部長</div>
+                <div class="spec">婦人科</div>
+                <div class="addressee">沖縄県立中部病院 婦人科 高橋 慶行 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="婦人科" data-name="三浦 耕子">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/10/1601890147.jpg" alt="三浦 耕子 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">婦人科</div>
+                <div class="name">三浦 耕子 <small>先生</small></div>
+                <div class="role">婦人科部長</div>
+                <div class="spec">婦人科</div>
+                <div class="addressee">沖縄県立中部病院 婦人科 三浦 耕子 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="婦人科" data-name="中澤 毅">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/10/1601890146.jpg" alt="中澤 毅 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">婦人科</div>
+                <div class="name">中澤 毅 <small>先生</small></div>
+                <div class="role">役職記載なし</div>
+                <div class="spec">婦人科／周産期／婦人科腫瘍</div>
+                <div class="addressee">沖縄県立中部病院 婦人科 中澤 毅 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="婦人科" data-name="石塚 貴紀">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="石塚 貴紀 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">婦人科</div>
+                <div class="name">石塚 貴紀 <small>先生</small></div>
+                <div class="role">役職記載なし</div>
+                <div class="spec">婦人科</div>
+                <div class="addressee">沖縄県立中部病院 婦人科 石塚 貴紀 先生</div>
+                
+              </div>
+            </article>
+            
+</div></section>
+</section>
+<section class="cat"><h2>その他診療部門</h2>
+<section class="dept" id="歯科口腔外科"><h3>歯科口腔外科 <span>5名</span></h3><div class="cards">
+
+            <article class="card" data-dept="歯科口腔外科" data-name="仲間 錠嗣">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2025/05/1747187214.jpg" alt="仲間 錠嗣 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">歯科口腔外科</div>
+                <div class="name">仲間 錠嗣 <small>先生</small></div>
+                <div class="role">歯科口腔外科部長</div>
+                <div class="spec">口唇口蓋裂</div>
+                <div class="addressee">沖縄県立中部病院 歯科口腔外科 仲間 錠嗣 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="歯科口腔外科" data-name="幸地 真人">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="幸地 真人 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">歯科口腔外科</div>
+                <div class="name">幸地 真人 <small>先生</small></div>
+                <div class="role">役職記載なし</div>
+                <div class="spec">歯科口腔外科</div>
+                <div class="addressee">沖縄県立中部病院 歯科口腔外科 幸地 真人 先生</div>
+                <p class="note">スタッフ一覧掲載・詳細欄未確認</p>
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="歯科口腔外科" data-name="稲福 玲奈">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="稲福 玲奈 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">歯科口腔外科</div>
+                <div class="name">稲福 玲奈 <small>先生</small></div>
+                <div class="role">歯科医師</div>
+                <div class="spec">一般歯科</div>
+                <div class="addressee">沖縄県立中部病院 歯科口腔外科 稲福 玲奈 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="歯科口腔外科" data-name="津波古 京子">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="津波古 京子 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">歯科口腔外科</div>
+                <div class="name">津波古 京子 <small>先生</small></div>
+                <div class="role">役職記載なし</div>
+                <div class="spec">歯科口腔外科</div>
+                <div class="addressee">沖縄県立中部病院 歯科口腔外科 津波古 京子 先生</div>
+                <p class="note">スタッフ一覧掲載・詳細欄未確認</p>
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="歯科口腔外科" data-name="石田 有宏">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2026/05/1778828363.png" alt="石田 有宏 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">歯科口腔外科</div>
+                <div class="name">石田 有宏 <small>先生</small></div>
+                <div class="role">形成外科医師</div>
+                <div class="spec">形成外科／口唇口蓋裂／顎変形症</div>
+                <div class="addressee">沖縄県立中部病院 歯科口腔外科 石田 有宏 先生</div>
+                
+              </div>
+            </article>
+            
+</div></section>
+<section class="dept" id="皮膚科"><h3>皮膚科 <span>1名</span></h3><div class="cards">
+
+            <article class="card" data-dept="皮膚科" data-name="鶴田 雄一郎">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="鶴田 雄一郎 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">皮膚科</div>
+                <div class="name">鶴田 雄一郎 <small>先生</small></div>
+                <div class="role">副部長</div>
+                <div class="spec">皮膚科一般</div>
+                <div class="addressee">沖縄県立中部病院 皮膚科 鶴田 雄一郎 先生</div>
+                
+              </div>
+            </article>
+            
+</div></section>
+<section class="dept" id="精神神経科"><h3>精神神経科 <span>1名</span></h3><div class="cards">
+
+            <article class="card" data-dept="精神神経科" data-name="三塚 智彦">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="三塚 智彦 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">精神神経科</div>
+                <div class="name">三塚 智彦 <small>先生</small></div>
+                <div class="role">精神科医長</div>
+                <div class="spec">精神科一般／総合病院精神医学</div>
+                <div class="addressee">沖縄県立中部病院 精神神経科 三塚 智彦 先生</div>
+                
+              </div>
+            </article>
+            
+</div></section>
+<section class="dept" id="救命救急センター"><h3>救命救急センター <span>8名</span></h3><div class="cards">
+
+            <article class="card" data-dept="救命救急センター" data-name="豊里 尚己">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/1584419169.jpg" alt="豊里 尚己 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">救命救急センター</div>
+                <div class="name">豊里 尚己 <small>先生</small></div>
+                <div class="role">救急科副部長</div>
+                <div class="spec">救急医学</div>
+                <div class="addressee">沖縄県立中部病院 救命救急センター 豊里 尚己 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="救命救急センター" data-name="山口 裕">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/1584419171.jpg" alt="山口 裕 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">救命救急センター</div>
+                <div class="name">山口 裕 <small>先生</small></div>
+                <div class="role">救急科副部長</div>
+                <div class="spec">救急医学</div>
+                <div class="addressee">沖縄県立中部病院 救命救急センター 山口 裕 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="救命救急センター" data-name="中山 由紀子">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/1584419178.jpg" alt="中山 由紀子 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">救命救急センター</div>
+                <div class="name">中山 由紀子 <small>先生</small></div>
+                <div class="role">救急科医長</div>
+                <div class="spec">救急医学</div>
+                <div class="addressee">沖縄県立中部病院 救命救急センター 中山 由紀子 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="救命救急センター" data-name="岡 正二郎">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="岡 正二郎 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">救命救急センター</div>
+                <div class="name">岡 正二郎 <small>先生</small></div>
+                <div class="role">救急科医長</div>
+                <div class="spec">救急医学</div>
+                <div class="addressee">沖縄県立中部病院 救命救急センター 岡 正二郎 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="救命救急センター" data-name="木全 俊介">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/1584419174.jpg" alt="木全 俊介 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">救命救急センター</div>
+                <div class="name">木全 俊介 <small>先生</small></div>
+                <div class="role">救急科医長</div>
+                <div class="spec">救急医学</div>
+                <div class="addressee">沖縄県立中部病院 救命救急センター 木全 俊介 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="救命救急センター" data-name="西山 隆">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2023/08/1692256663.jpg" alt="西山 隆 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">救命救急センター</div>
+                <div class="name">西山 隆 <small>先生</small></div>
+                <div class="role">救急科部長</div>
+                <div class="spec">救急医学</div>
+                <div class="addressee">沖縄県立中部病院 救命救急センター 西山 隆 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="救命救急センター" data-name="江田 哲信">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2025/06/1749104362.jpg" alt="江田 哲信 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">救命救急センター</div>
+                <div class="name">江田 哲信 <small>先生</small></div>
+                <div class="role">救急科医師</div>
+                <div class="spec">救急</div>
+                <div class="addressee">沖縄県立中部病院 救命救急センター 江田 哲信 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="救命救急センター" data-name="久津見 整">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2026/05/1779150571.png" alt="久津見 整 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">救命救急センター</div>
+                <div class="name">久津見 整 <small>先生</small></div>
+                <div class="role">医師</div>
+                <div class="spec">救急／外科</div>
+                <div class="addressee">沖縄県立中部病院 救命救急センター 久津見 整 先生</div>
+                
+              </div>
+            </article>
+            
+</div></section>
+<section class="dept" id="リハビリテーション科"><h3>リハビリテーション科 <span>1名</span></h3><div class="cards">
+
+            <article class="card" data-dept="リハビリテーション科" data-name="喜久里 教昌">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/1583649869.jpg" alt="喜久里 教昌 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">リハビリテーション科</div>
+                <div class="name">喜久里 教昌 <small>先生</small></div>
+                <div class="role">リハビリテーション科部長</div>
+                <div class="spec">整形外科</div>
+                <div class="addressee">沖縄県立中部病院 リハビリテーション科 喜久里 教昌 先生</div>
+                
+              </div>
+            </article>
+            
+</div></section>
+<section class="dept" id="麻酔科"><h3>麻酔科 <span>8名</span></h3><div class="cards">
+
+            <article class="card" data-dept="麻酔科" data-name="嘉手川 康人">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2021/04/1619750701.png" alt="嘉手川 康人 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">麻酔科</div>
+                <div class="name">嘉手川 康人 <small>先生</small></div>
+                <div class="role">麻酔科医師</div>
+                <div class="spec">麻酔科</div>
+                <div class="addressee">沖縄県立中部病院 麻酔科 嘉手川 康人 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="麻酔科" data-name="西 啓亨">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/04/1585807301.jpg" alt="西 啓亨 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">麻酔科</div>
+                <div class="name">西 啓亨 <small>先生</small></div>
+                <div class="role">麻酔科部長</div>
+                <div class="spec">麻酔科</div>
+                <div class="addressee">沖縄県立中部病院 麻酔科 西 啓亨 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="麻酔科" data-name="久保田 陽秋">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="久保田 陽秋 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">麻酔科</div>
+                <div class="name">久保田 陽秋 <small>先生</small></div>
+                <div class="role">麻酔科副部長</div>
+                <div class="spec">麻酔科</div>
+                <div class="addressee">沖縄県立中部病院 麻酔科 久保田 陽秋 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="麻酔科" data-name="石原 昌貴">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2024/05/1716530842.jpg" alt="石原 昌貴 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">麻酔科</div>
+                <div class="name">石原 昌貴 <small>先生</small></div>
+                <div class="role">麻酔科医長</div>
+                <div class="spec">麻酔科</div>
+                <div class="addressee">沖縄県立中部病院 麻酔科 石原 昌貴 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="麻酔科" data-name="林 美希">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="林 美希 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">麻酔科</div>
+                <div class="name">林 美希 <small>先生</small></div>
+                <div class="role">医師</div>
+                <div class="spec">麻酔科</div>
+                <div class="addressee">沖縄県立中部病院 麻酔科 林 美希 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="麻酔科" data-name="兼島 充基">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2024/01/1705645566.jpg" alt="兼島 充基 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">麻酔科</div>
+                <div class="name">兼島 充基 <small>先生</small></div>
+                <div class="role">麻酔科医師</div>
+                <div class="spec">麻酔科</div>
+                <div class="addressee">沖縄県立中部病院 麻酔科 兼島 充基 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="麻酔科" data-name="金城 健大">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="金城 健大 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">麻酔科</div>
+                <div class="name">金城 健大 <small>先生</small></div>
+                <div class="role">医長</div>
+                <div class="spec">麻酔一般</div>
+                <div class="addressee">沖縄県立中部病院 麻酔科 金城 健大 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="麻酔科" data-name="安富祖 素子">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="安富祖 素子 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">麻酔科</div>
+                <div class="name">安富祖 素子 <small>先生</small></div>
+                <div class="role">医師</div>
+                <div class="spec">麻酔科</div>
+                <div class="addressee">沖縄県立中部病院 麻酔科 安富祖 素子 先生</div>
+                
+              </div>
+            </article>
+            
+</div></section>
+<section class="dept" id="地域ケア科"><h3>地域ケア科 <span>8名</span></h3><div class="cards">
+
+            <article class="card" data-dept="地域ケア科" data-name="高山 義浩">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/1584062166.jpg" alt="高山 義浩 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">地域ケア科</div>
+                <div class="name">高山 義浩 <small>先生</small></div>
+                <div class="role">地域診療科 部長</div>
+                <div class="spec">在宅医療／総合内科／感染症</div>
+                <div class="addressee">沖縄県立中部病院 地域ケア科 高山 義浩 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="地域ケア科" data-name="村田 祥子">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="村田 祥子 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">地域ケア科</div>
+                <div class="name">村田 祥子 <small>先生</small></div>
+                <div class="role">役職記載なし</div>
+                <div class="spec">家庭医療／緩和ケア</div>
+                <div class="addressee">沖縄県立中部病院 地域ケア科 村田 祥子 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="地域ケア科" data-name="幸喜 翔">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="幸喜 翔 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">地域ケア科</div>
+                <div class="name">幸喜 翔 <small>先生</small></div>
+                <div class="role">役職記載なし</div>
+                <div class="spec">家庭医療／総合診療</div>
+                <div class="addressee">沖縄県立中部病院 地域ケア科 幸喜 翔 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="地域ケア科" data-name="安座間 由美子">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="安座間 由美子 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">地域ケア科</div>
+                <div class="name">安座間 由美子 <small>先生</small></div>
+                <div class="role">医長</div>
+                <div class="spec">緩和ケア内科</div>
+                <div class="addressee">沖縄県立中部病院 地域ケア科 安座間 由美子 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="地域ケア科" data-name="下地 遼">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2025/04/1744261835.jpg" alt="下地 遼 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">地域ケア科</div>
+                <div class="name">下地 遼 <small>先生</small></div>
+                <div class="role">医師</div>
+                <div class="spec">家庭医療</div>
+                <div class="addressee">沖縄県立中部病院 地域ケア科 下地 遼 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="地域ケア科" data-name="新村 真人">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2025/04/1744261834.jpg" alt="新村 真人 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">地域ケア科</div>
+                <div class="name">新村 真人 <small>先生</small></div>
+                <div class="role">医師</div>
+                <div class="spec">総合診療科</div>
+                <div class="addressee">沖縄県立中部病院 地域ケア科 新村 真人 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="地域ケア科" data-name="徳田 暁拓">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2025/05/1746153468.jpg" alt="徳田 暁拓 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">地域ケア科</div>
+                <div class="name">徳田 暁拓 <small>先生</small></div>
+                <div class="role">医師</div>
+                <div class="spec">総合診療</div>
+                <div class="addressee">沖縄県立中部病院 地域ケア科 徳田 暁拓 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="地域ケア科" data-name="大田 瑞生">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="大田 瑞生 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">地域ケア科</div>
+                <div class="name">大田 瑞生 <small>先生</small></div>
+                <div class="role">医師</div>
+                <div class="spec">総合診療</div>
+                <div class="addressee">沖縄県立中部病院 地域ケア科 大田 瑞生 先生</div>
+                
+              </div>
+            </article>
+            
+</div></section>
+<section class="dept" id="集中治療科"><h3>集中治療科 <span>2名</span></h3><div class="cards">
+
+            <article class="card" data-dept="集中治療科" data-name="井澤 純一">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2022/05/1651471141.jpg" alt="井澤 純一 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">集中治療科</div>
+                <div class="name">井澤 純一 <small>先生</small></div>
+                <div class="role">集中治療科 医長（国外留学中）</div>
+                <div class="spec">集中治療</div>
+                <div class="addressee">沖縄県立中部病院 集中治療科 井澤 純一 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="集中治療科" data-name="酒井 亮裕">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2023/05/1683610399.jpg" alt="酒井 亮裕 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">集中治療科</div>
+                <div class="name">酒井 亮裕 <small>先生</small></div>
+                <div class="role">役職記載なし</div>
+                <div class="spec">集中治療／外科</div>
+                <div class="addressee">沖縄県立中部病院 集中治療科 酒井 亮裕 先生</div>
+                
+              </div>
+            </article>
+            
+</div></section>
+<section class="dept" id="放射線診断科"><h3>放射線診断科 <span>5名</span></h3><div class="cards">
+
+            <article class="card" data-dept="放射線診断科" data-name="安谷 正">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/1584427886.jpg" alt="安谷 正 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">放射線診断科</div>
+                <div class="name">安谷 正 <small>先生</small></div>
+                <div class="role">放射線科副部長</div>
+                <div class="spec">放射線診断学</div>
+                <div class="addressee">沖縄県立中部病院 放射線診断科 安谷 正 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="放射線診断科" data-name="髙良 博明">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/1584427882.jpg" alt="髙良 博明 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">放射線診断科</div>
+                <div class="name">髙良 博明 <small>先生</small></div>
+                <div class="role">副院長・放射線科部長</div>
+                <div class="spec">画像診断／IVR</div>
+                <div class="addressee">沖縄県立中部病院 放射線診断科 髙良 博明 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="放射線診断科" data-name="渡口 真史">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2022/06/1654131536.jpg" alt="渡口 真史 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">放射線診断科</div>
+                <div class="name">渡口 真史 <small>先生</small></div>
+                <div class="role">医師</div>
+                <div class="spec">放射線診断学／IVR</div>
+                <div class="addressee">沖縄県立中部病院 放射線診断科 渡口 真史 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="放射線診断科" data-name="城間 勇生">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2023/05/1683594923.jpg" alt="城間 勇生 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">放射線診断科</div>
+                <div class="name">城間 勇生 <small>先生</small></div>
+                <div class="role">医師</div>
+                <div class="spec">放射線診断学</div>
+                <div class="addressee">沖縄県立中部病院 放射線診断科 城間 勇生 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="放射線診断科" data-name="佐東 征記">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2025/06/1749089283.jpg" alt="佐東 征記 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">放射線診断科</div>
+                <div class="name">佐東 征記 <small>先生</small></div>
+                <div class="role">医師</div>
+                <div class="spec">放射線</div>
+                <div class="addressee">沖縄県立中部病院 放射線診断科 佐東 征記 先生</div>
+                
+              </div>
+            </article>
+            
+</div></section>
+<section class="dept" id="放射線治療科"><h3>放射線治療科 <span>2名</span></h3><div class="cards">
+
+            <article class="card" data-dept="放射線治療科" data-name="戸板 孝文">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2025/12/1764914464.png" alt="戸板 孝文 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">放射線治療科</div>
+                <div class="name">戸板 孝文 <small>先生</small></div>
+                <div class="role">放射線治療科部長／放射線治療センター長</div>
+                <div class="spec">放射線治療</div>
+                <div class="addressee">沖縄県立中部病院 放射線治療科 戸板 孝文 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="放射線治療科" data-name="豊平 大輔">
+              <div class="photo_wrap noimg">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg" alt="豊平 大輔 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">放射線治療科</div>
+                <div class="name">豊平 大輔 <small>先生</small></div>
+                <div class="role">医師</div>
+                <div class="spec">放射線治療</div>
+                <div class="addressee">沖縄県立中部病院 放射線治療科 豊平 大輔 先生</div>
+                
+              </div>
+            </article>
+            
+</div></section>
+<section class="dept" id="頭蓋顎顔面センター"><h3>頭蓋顎顔面センター <span>4名</span></h3><div class="cards">
+
+            <article class="card" data-dept="頭蓋顎顔面センター" data-name="須藤 敏">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/1584329790.jpg" alt="須藤 敏 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">頭蓋顎顔面センター</div>
+                <div class="name">須藤 敏 <small>先生</small></div>
+                <div class="role">センター長</div>
+                <div class="spec">耳鼻咽喉・頭頸部外科</div>
+                <div class="addressee">沖縄県立中部病院 頭蓋顎顔面センター 須藤 敏 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="頭蓋顎顔面センター" data-name="比嘉 努">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2025/06/1750816678.jpg" alt="比嘉 努 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">頭蓋顎顔面センター</div>
+                <div class="name">比嘉 努 <small>先生</small></div>
+                <div class="role">副センター長</div>
+                <div class="spec">口腔外科／顎変形症</div>
+                <div class="addressee">沖縄県立中部病院 頭蓋顎顔面センター 比嘉 努 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="頭蓋顎顔面センター" data-name="仲間 錠嗣">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2025/05/1747187214.jpg" alt="仲間 錠嗣 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">頭蓋顎顔面センター</div>
+                <div class="name">仲間 錠嗣 <small>先生</small></div>
+                <div class="role">副センター長</div>
+                <div class="spec">口腔外科</div>
+                <div class="addressee">沖縄県立中部病院 頭蓋顎顔面センター 仲間 錠嗣 先生</div>
+                
+              </div>
+            </article>
+            
+
+            <article class="card" data-dept="頭蓋顎顔面センター" data-name="石田 有宏">
+              <div class="photo_wrap">
+                <img src="https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2026/05/1778828363.png" alt="石田 有宏 医師写真" loading="lazy" onerror="this.onerror=null;this.src='https://chubuweb.hosp.pref.okinawa.jp/chubuhosp/wp-content/uploads/2020/03/noimage.jpg';this.closest('.photo_wrap').classList.add('noimg');">
+              </div>
+              <div class="info">
+                <div class="dept_label">頭蓋顎顔面センター</div>
+                <div class="name">石田 有宏 <small>先生</small></div>
+                <div class="role">頭蓋顎顔面センター顧問</div>
+                <div class="spec">形成外科／口唇口蓋裂／顎変形症</div>
+                <div class="addressee">沖縄県立中部病院 頭蓋顎顔面センター 石田 有宏 先生</div>
+                
+              </div>
+            </article>
+            
+</div></section>
+</section>
+  <footer>
+    出典：沖縄県立中部病院 公式ホームページ「部門・診療科」および各診療科ページ。写真URLと出典URLはCSV・Excel台帳にも保持しています。
+  </footer>
+</main>
+<script>
+const q = document.getElementById('q');
+q.addEventListener('input', () => {
+  const term = q.value.trim().toLowerCase();
+  document.querySelectorAll('.card').forEach(card => {
+    const text = card.innerText.toLowerCase();
+    card.classList.toggle('hidden', term && !text.includes(term));
+  });
+  document.querySelectorAll('.dept').forEach(dept => {
+    const any = dept.querySelectorAll('.card:not(.hidden)').length > 0;
+    dept.classList.toggle('hidden', term && !any);
+  });
+  document.querySelectorAll('.cat').forEach(cat => {
+    const any = cat.querySelectorAll('.dept:not(.hidden)').length > 0;
+    cat.classList.toggle('hidden', term && !any);
+  });
+});
+</script>
+</body>
+</html>
